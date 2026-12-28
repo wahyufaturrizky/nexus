@@ -8,6 +8,8 @@
 
 An identity service and its admin app. People register, sign in and manage their profile. Staff find users, assign roles and unlock accounts, and every important action lands in an audit log.
 
+**Live demo:** https://nxus-dev.vercel.app. Choose a demo account, no password needed. The first visit after a quiet period takes longer while the API starts. The demo is public, so do not register with real data.
+
 Java 21 · Spring Boot 3.5 · PostgreSQL 16 · Flyway · React 19 · TypeScript · Tailwind CSS 4 · Three.js
 
 ## Architecture
