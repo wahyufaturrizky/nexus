@@ -1,0 +1,11 @@
+# Only the two apps are needed to build
+.env*
+.github
+.mcp.json
+.vscode
+docs
+scripts
+README.md
+node_modules
+dist
+target
