@@ -7,6 +7,7 @@ import { setSceneMode } from "@/fx/store";
 import type { Permission } from "@/lib/types";
 import { cn } from "@/lib/cn";
 import { AnimatedOutlet } from "./AnimatedOutlet";
+import { Footer } from "./Footer";
 import { Logo } from "./Logo";
 
 const NAV: { to: string; label: string; icon: typeof Users; perm?: Permission }[] = [
@@ -98,13 +99,14 @@ export function AppShell() {
           </motion.button>
         </div>
       </motion.aside>
-      <main className="min-w-0 flex-1 px-4 py-6 sm:px-8 lg:px-12 lg:py-10">
+      <main className="flex min-w-0 flex-1 flex-col px-4 py-6 sm:px-8 lg:px-12 lg:py-10">
         {isDemo && (
-          <p className="glass mx-auto mb-6 max-w-6xl rounded-xl px-4 py-2.5 text-sm text-mute">
+          <p className="glass mx-auto mb-6 w-full max-w-6xl rounded-xl px-4 py-2.5 text-sm text-mute">
             <span className="font-medium text-neon-cyan">Demo account.</span> You see sample people only, and changes are turned off.
           </p>
         )}
-        <AnimatedOutlet depth={1} className="mx-auto max-w-6xl" />
+        <AnimatedOutlet depth={1} className="mx-auto w-full max-w-6xl" />
+        <Footer className="mx-auto mt-auto w-full max-w-6xl pt-10" />
       </main>
     </div>
   );

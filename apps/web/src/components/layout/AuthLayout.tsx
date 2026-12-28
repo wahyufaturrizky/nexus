@@ -4,6 +4,7 @@ import { motion } from "motion/react";
 import { useAuth } from "@/app/auth";
 import { setSceneMode } from "@/fx/store";
 import { AnimatedOutlet } from "./AnimatedOutlet";
+import { Footer } from "./Footer";
 import { Logo } from "./Logo";
 
 const HEADLINE = "Identity at light speed.";
@@ -27,6 +28,7 @@ export function AuthLayout() {
           </div>
         </div>
         <p className="text-xs text-mute">Secured with rotating refresh tokens · RBAC · audit trail</p>
+        <Footer className="mt-2" />
       </div>
       {/* Right column is mostly empty on purpose: the 3D core lives there. */}
       <div className="relative hidden items-end p-12 lg:flex">

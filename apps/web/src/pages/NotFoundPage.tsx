@@ -1,5 +1,6 @@
 import { useNavigate } from "react-router";
 import { motion } from "motion/react";
+import { Footer } from "@/components/layout/Footer";
 import { Button } from "@/components/ui/Button";
 
 export function NotFoundPage() {
@@ -16,6 +17,7 @@ export function NotFoundPage() {
         </motion.h1>
         <p className="mt-4 text-mute">This sector of space is uncharted.</p>
         <Button size="lg" className="mt-8" onClick={() => navigate("/")}>Return to base</Button>
+        <Footer className="mt-12" />
       </div>
     </div>
   );
