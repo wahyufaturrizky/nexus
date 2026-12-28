@@ -1,0 +1,19 @@
+# Vercel (container runtime) + Neon Postgres.
+# Required env vars: DB_URL, DB_USERNAME, DB_PASSWORD, JWT_SECRET (see docs/12-deploy-vercel-neon.md)
+spring:
+  datasource:
+    # No localhost defaults: a missing variable must fail the startup.
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    hikari:
+      maximum-pool-size: 5 # per instance; Vercel may run several
+      minimum-idle: 0 # let Neon suspend when idle
+      idle-timeout: 60000
+      connection-timeout: 20000 # a suspended Neon compute needs a moment to wake up
+
+server:
+  port: ${PORT:80} # Vercel routes to port 80 unless PORT is set
+  # Client IP, host and scheme come from Vercel's X-Forwarded-* headers.
+  # Vercel overwrites them, so clients cannot spoof them. Don't use this profile without a proxy in front.
+  forward-headers-strategy: framework

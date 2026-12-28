@@ -1,0 +1,24 @@
+spring:
+  jpa:
+    properties:
+      hibernate:
+        format_sql: true
+
+app:
+  security:
+    jwt:
+      # local dev only, never use in a real environment. Generate your own: openssl rand -base64 64
+      secret: H4y1Gtg0ejjK3zm06nkyIK+LlYI2rZXr5oZFx2DkP8ugKvsL80mi2Dnqi9155KAXM/2p8X2dC6/R72FhRkWhAw==
+  demo:
+    enabled: true
+  bootstrap:
+    admin:
+      username: admin
+      email: admin@example.com
+      password: ${ADMIN_PASSWORD:} # no default: without it, no admin is created
+
+logging:
+  level:
+    org.hibernate.SQL: debug # print every SQL statement
+    org.hibernate.orm.jdbc.bind: trace # print bound parameter values
+    org.springframework.security: debug # see the filter chain for every request while learning

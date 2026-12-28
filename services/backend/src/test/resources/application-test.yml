@@ -1,0 +1,16 @@
+app:
+  security:
+    jwt:
+      secret: dGVzdC1vbmx5LXNlY3JldC10ZXN0LW9ubHktc2VjcmV0LXRlc3Qtb25seS1zZWNyZXQtMTIzNDU2Nzg5MA==
+    login-rate-limit-per-minute: 1000
+  demo:
+    enabled: true
+  bootstrap:
+    admin:
+      username: admin
+      email: admin@example.com
+      password: Admin@Passw0rd!
+
+logging:
+  level:
+    org.hibernate.SQL: warn

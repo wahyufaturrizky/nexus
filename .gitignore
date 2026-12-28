@@ -1,0 +1,17 @@
+.DS_Store
+.idea/
+.vscode/
+.vercel/
+.neon
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+target/
+*.log
+
+# Personal interview notes, kept on this machine only
+docs/11-interview-prep.md
+docs/interview-deck.html
+docs/senior-backend-qa.html
